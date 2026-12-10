@@ -12,8 +12,7 @@
   "mcpServers": {
     "pallyy": {
       "type": "http",
-      "url": "https://app.pallyy.com/mcp",
-      "note": "Official Pallyy MCP server (hosted, streamable HTTP). Signs in with OAuth on first connection: the agent is prompted to approve access to your Pallyy account and choose which social sets it may use. No token or local install required."
+      "url": "https://app.pallyy.com/mcp"
     }
   }
 }
