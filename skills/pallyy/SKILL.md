@@ -1,6 +1,6 @@
 ---
 name: pallyy
-description: Schedule, review and publish social media posts through the user's Pallyy account via the Pallyy MCP server. Use when the user asks to plan, draft, schedule, list or update social media posts, import media into their library, or pin notes to their content calendar.
+description: Schedule social media posts and review the content calendar through the user's Pallyy account via the Pallyy MCP server. Use when the user asks to plan, draft, schedule, list or update social media posts, import media into their library, or pin notes to their content calendar.
 ---
 
 # Pallyy
