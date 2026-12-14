@@ -25,7 +25,7 @@ Plugins and marketplaces:
 - **Grok Bot**: Settings, Plugins, search Pallyy.
 - **Grok Build**: `plugin install pallyy` from the xAI marketplace.
 - **Gemini CLI**: `gemini extensions install https://github.com/pallyysocial/pallyy-agent`.
-- **Codex, OpenClaw, Hermes Agent, GitHub Copilot and other agents that install skills**: `npx skills add pallyysocial/pallyy-agent`, then create an API key at [Settings > API Keys](https://app.pallyy.com/settings/api-keys) and give it to the agent when it asks.
+- **Codex, OpenClaw, Hermes Agent, GitHub Copilot and other agents that install skills**: `npx skills add pallyysocial/pallyy-agent`, then add `https://app.pallyy.com/mcp` as an MCP server in the agent's own settings and sign in to Pallyy when it asks.
 
 Agents that take a custom MCP connector:
 
