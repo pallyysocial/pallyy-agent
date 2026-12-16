@@ -36,4 +36,4 @@ Pallyy is a social media scheduler for agencies and brands. Each client or brand
 - Dates are ISO 8601 in UTC. Convert from the user's timezone before sending.
 - A Pinterest post needs a `board` to be scheduled: take its `id` and `name` from `list_pinterest_boards`.
 - Tool results are the same JSON the REST API returns; the field reference is at https://pallyy.com/docs/api/mcp/tools.
-- The user signs in to Pallyy when the client first connects and approves the social sets and permissions it gets. Never ask the user for a password, API key or token.
+- The user signs in to Pallyy when the client first connects and approves the social sets and permissions it gets. Never ask the user for a password or any other secret.
